@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Product Details | Silver Lining Wardrobe</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+  <!-- If Bareera's shared theme exists, link it HERE (before shopping.css):
+       <link rel="stylesheet" href="css/theme.css"> -->
+  <link rel="stylesheet" href="css/shopping.css">
+</head>
+<body>
+
+  <!-- ===== TEMPORARY HEADER (replace with Bareera's shared navigation) ===== -->
+  <header class="sw-header">
+    <div class="sw-container sw-header-inner">
+      <a class="sw-logo" href="index.html">Silver Lining <span>Wardrobe</span></a>
+      <nav class="sw-nav" aria-label="Main navigation">
+        <a href="index.html">Home</a>
+        <a href="shop.html" class="is-current">Shop All</a>
+        <a href="womens-collection.html">Women</a>
+        <a href="mens-collection.html">Men</a>
+        <a href="footwear.html">Footwear</a>
+        <a href="jewellery.html">Jewellery</a>
+      </nav>
+      <div class="sw-icons">
+        <a class="sw-icon-link" href="wishlist.html" aria-label="Wishlist">
+          <svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path d="M12 20.5C5 16 3 12 3 9a4.5 4.5 0 0 1 9-1.2A4.5 4.5 0 0 1 21 9c0 3-2 7-9 11.5z" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/></svg>
+          <span class="sw-badge" data-wishlist-count hidden>0</span>
+        </a>
+        <a class="sw-icon-link" href="cart.html" aria-label="Shopping cart">
+          <svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path d="M5 8h14l-1 12H6L5 8z M9 8V6a3 3 0 0 1 6 0v2" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/></svg>
+          <span class="sw-badge" data-cart-count hidden>0</span>
+        </a>
+      </div>
+    </div>
+  </header>
+  <!-- ===== END TEMPORARY HEADER ===== -->
+
+  <!-- product-details.js fills this area using the ?id=... in the web address -->
+  <main class="sw-container" id="product-root" aria-live="polite">
+    <p style="padding:60px 0;text-align:center;color:#6b6d73">Loading product...</p>
+  </main>
+
+  <!-- ===== TEMPORARY FOOTER (replace with Bareera's shared footer) ===== -->
+  <footer class="sw-footer">
+    <div class="sw-container">
+      <p>&copy; 2026 Silver Lining Wardrobe &middot; IoBM ICT Project &middot; Group 6</p>
+      <p><a href="about.html">About</a><a href="contact.html">Contact</a><a href="faq.html">FAQ</a><a href="size-guide.html">Size Guide</a></p>
+    </div>
+  </footer>
+  <!-- ===== END TEMPORARY FOOTER ===== -->
+
+  <script src="js/products.js"></script>
+  <script src="js/storage.js"></script>
+  <script src="js/product-details.js"></script>
+</body>
+</html>
