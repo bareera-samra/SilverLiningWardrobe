@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Checkout (demo) | Silver Lining Wardrobe</title>
+<link rel="stylesheet" href="style.css"><!-- shared theme -->
+<link rel="stylesheet" href="account-support.css">
+</head>
+<body>
+<!-- Temporary nav: replace with the shared navbar -->
+<header><nav class="lsw-nav" aria-label="Main"><a href="index.html">Home</a><a href="shop.html">Shop</a><a href="cart.html">Cart</a><a href="login.html">Login</a><a href="contact.html">Contact</a><a href="faq.html">FAQ</a></nav></header>
+<main class="lsw">
+<h1>Checkout (demo)</h1>
+<p>No payment is taken and nothing will be delivered.</p>
+<div id="empty" hidden><p>Your cart is empty.</p><a class="btn" href="shop.html">Continue shopping</a></div>
+<p id="done" class="success" role="status" tabindex="-1" hidden></p>
+<div id="checkout" class="cols" hidden>
+<form id="checkout-form" novalidate><h2>Delivery details</h2>
+<div class="field"><label for="name">Full name</label><input id="name" type="text" aria-describedby="name-err" autocomplete="name"><small class="err" id="name-err"></small></div>
+<div class="field"><label for="email">Email</label><input id="email" type="email" aria-describedby="email-err" ><small class="err" id="email-err"></small></div>
+<div class="field"><label for="phone">Phone</label><input id="phone" type="tel" aria-describedby="phone-err" ><small class="err" id="phone-err"></small></div>
+<div class="field"><label for="address">Address</label><input id="address" type="text" aria-describedby="address-err" ><small class="err" id="address-err"></small></div>
+<div class="field"><label for="city">City</label><input id="city" type="text" aria-describedby="city-err" ><small class="err" id="city-err"></small></div>
+<div class="field"><label for="postal">Postal code</label><input id="postal" type="text" aria-describedby="postal-err" inputmode="numeric"><small class="err" id="postal-err"></small></div>
+<button class="btn">Place demo order</button></form>
+<section class="card"><h2>Order summary</h2><ul id="items"></ul><p class="total">Total: <span id="total"></span></p></section>
+</div>
+</main>
+<!-- Temporary footer: replace with the shared footer -->
+<footer class="lsw-foot">Silver Lining Wardrobe (class demo)</footer>
+<script src="account-support.js"></script>
+</body>
+</html>

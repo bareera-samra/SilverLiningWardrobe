@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Login / Sign-up | Silver Lining Wardrobe</title>
+<link rel="stylesheet" href="style.css"><!-- shared theme -->
+<link rel="stylesheet" href="account-support.css">
+</head>
+<body>
+<!-- Temporary nav: replace with the shared navbar -->
+<header><nav class="lsw-nav" aria-label="Main"><a href="index.html">Home</a><a href="shop.html">Shop</a><a href="cart.html">Cart</a><a href="login.html">Login</a><a href="contact.html">Contact</a><a href="faq.html">FAQ</a></nav></header>
+<main class="lsw">
+<h1>Login / Sign-up</h1>
+<p>Classroom demo only. Accounts are saved unencrypted in this browser, so never use a real password.</p>
+<div class="cols">
+<form id="signup-form" novalidate><h2>Sign up</h2>
+<div class="field"><label for="s-name">Name</label><input id="s-name" type="text" aria-describedby="s-name-err" ><small class="err" id="s-name-err"></small></div>
+<div class="field"><label for="s-email">Email</label><input id="s-email" type="email" aria-describedby="s-email-err" ><small class="err" id="s-email-err"></small></div>
+<div class="field"><label for="s-pass">Password</label><input id="s-pass" type="password" aria-describedby="s-pass-err" ><small class="err" id="s-pass-err"></small></div>
+<ul id="rules" aria-live="polite"><li id="r-len">At least 8 characters</li><li id="r-cap">One capital letter</li><li id="r-num">One number</li><li id="r-sym">One symbol</li></ul>
+<button class="btn">Create account</button><p class="msg" role="status"></p></form>
+<form id="login-form" novalidate><h2>Log in</h2>
+<div class="field"><label for="l-email">Email</label><input id="l-email" type="email" aria-describedby="l-email-err" ><small class="err" id="l-email-err"></small></div>
+<div class="field"><label for="l-pass">Password</label><input id="l-pass" type="password" aria-describedby="l-pass-err" ><small class="err" id="l-pass-err"></small></div>
+<button class="btn">Log in</button><p class="msg" role="status"></p></form>
+</div>
+</main>
+<!-- Temporary footer: replace with the shared footer -->
+<footer class="lsw-foot">Silver Lining Wardrobe (class demo)</footer>
+<script src="account-support.js"></script>
+</body>
+</html>

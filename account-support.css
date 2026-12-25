@@ -1,0 +1,25 @@
+/* Styles for Checkout, Login, Contact and FAQ only.
+   Uses the shared theme's variables if they exist, otherwise the fallbacks. */
+.lsw { max-width: 960px; margin: 0 auto; padding: 24px 16px; font-family: var(--font-body, Georgia, serif); }
+.lsw * { box-sizing: border-box; }
+.lsw [hidden] { display: none !important; }
+.lsw-nav { display: flex; flex-wrap: wrap; justify-content: center; gap: 16px; padding: 14px; }
+.lsw-foot { text-align: center; padding: 24px; }
+.cols { display: grid; grid-template-columns: 1fr 1fr; gap: 32px; align-items: start; }
+.card { border: 1px solid var(--border-color, #c9ced6); border-radius: 8px; padding: 0 20px 20px; }
+.field { margin-bottom: 14px; }
+.field label { display: block; margin-bottom: 4px; }
+.field input, .field textarea { width: 100%; padding: 10px; font: inherit; border: 1px solid #777; border-radius: 4px; }
+.field [aria-invalid="true"] { border: 2px solid #b00020; }
+.err { color: #b00020; }
+.btn { display: inline-block; background: var(--primary-color, #3d4a5c); color: #fff; border: 0; border-radius: 4px; padding: 12px 22px; font: inherit; cursor: pointer; text-decoration: none; }
+.lsw :focus-visible { outline: 3px solid #2563eb; outline-offset: 2px; }
+.success { color: #146c2e; font-weight: bold; }
+.total { font-weight: bold; font-size: 1.2rem; }
+#rules li::before { content: "✗ "; }
+#rules li.ok { color: #146c2e; }
+#rules li.ok::before { content: "✓ "; }
+.faq-q { width: 100%; text-align: left; background: none; color: inherit; border: 0; border-bottom: 1px solid #aaa; padding: 14px 0; font: inherit; cursor: pointer; }
+.faq-q::after { content: "+"; float: right; }
+.faq-q[aria-expanded="true"]::after { content: "−"; }
+@media (max-width: 700px) { .cols { grid-template-columns: 1fr; } }
