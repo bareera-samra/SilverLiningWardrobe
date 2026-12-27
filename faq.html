@@ -1,36 +1,142 @@
 <!DOCTYPE html>
 <html lang="en">
-<head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>FAQ | Silver Lining Wardrobe</title>
-<link rel="stylesheet" href="style.css"><!-- shared theme -->
-<link rel="stylesheet" href="account-support.css">
-</head>
-<body>
-<!-- Temporary nav: replace with the shared navbar -->
-<header><nav class="lsw-nav" aria-label="Main"><a href="index.html">Home</a><a href="shop.html">Shop</a><a href="cart.html">Cart</a><a href="login.html">Login</a><a href="contact.html">Contact</a><a href="faq.html">FAQ</a></nav></header>
-<main class="lsw">
-<h1>FAQ</h1>
-<h2>Shipping</h2>
-<h3><button type="button" class="faq-q" aria-expanded="false" aria-controls="a1">How long does delivery take?</button></h3>
-<div class="faq-a" id="a1" hidden><p>Sample policy: 3 to 5 working days within Pakistan.</p></div>
-<h3><button type="button" class="faq-q" aria-expanded="false" aria-controls="a2">Do you ship internationally?</button></h3>
-<div class="faq-a" id="a2" hidden><p>Not at present. Sample policy: delivery is within Pakistan only.</p></div>
-<h2>Returns</h2>
-<h3><button type="button" class="faq-q" aria-expanded="false" aria-controls="a3">Can I return an item?</button></h3>
-<div class="faq-a" id="a3" hidden><p>Sample policy: within 14 days, unworn and with tags attached.</p></div>
-<h3><button type="button" class="faq-q" aria-expanded="false" aria-controls="a4">Can I exchange a size?</button></h3>
-<div class="faq-a" id="a4" hidden><p>Sample policy: yes, within 14 days, if the size is in stock.</p></div>
-<h2>Payment</h2>
-<h3><button type="button" class="faq-q" aria-expanded="false" aria-controls="a5">Which payment methods do you accept?</button></h3>
-<div class="faq-a" id="a5" hidden><p>This is a demo website, so no payment is taken.</p></div>
-<h3><button type="button" class="faq-q" aria-expanded="false" aria-controls="a6">Do I need to enter card details?</button></h3>
-<div class="faq-a" id="a6" hidden><p>No. The demo checkout only asks for delivery details.</p></div>
+<>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>FAQ | Silver Lining Wardrobe</title>
+    <link rel="stylesheet" href="css/style.css">
+<link rel="stylesheet" href="css/account-support.css">    </head>
 
-</main>
-<!-- Temporary footer: replace with the shared footer -->
-<footer class="lsw-foot">Silver Lining Wardrobe (class demo)</footer>
-<script src="account-support.js"></script>
-</body>
+    <body>
+        <header class="site-header">
+            <nav class="navbar container">
+
+                <a href="index.html" class="brand-logo">
+                    <img src="assets/images/logo.webp" alt="Silver Lining Wardrobe Logo">
+                </a>
+
+                <button class="menu-toggle" id="menuToggle" aria-label="Open navigation menu" aria-expanded="false">
+                    ☰
+                </button>
+
+                <ul class="nav-links" id="navLinks">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="about.html">About Us</a></li>
+                    <li><a href="shop.html">Shop All</a></li>
+
+                    <li class="dropdown">
+                        <a href="#" class="dropdown-link">
+                            Collections <span>⌄</span>
+                        </a>
+                        <ul class="dropdown-menu">
+                            <li><a href="women.html">Women's Collection</a></li>
+                            <li><a href="men.html">Men's Collection</a></li>
+                            <li><a href="footwear.html">Footwear</a></li>
+                            <li><a href="jewellery.html">Jewellery</a></li>
+                        </ul>
+                    </li>
+
+                    <li><a href="new-arrivals.html">New Arrivals</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                    <li>
+                        <a href="wishlist.html">♡ Wishlist <span data-wishlist-count></span></a>
+                    </li>
+                    <li>
+                        <a href="cart.html">♧ Cart <span data-cart-count></span></a>
+                    </li>
+                </ul>
+            </nav>
+        </header>
+        <main class="lsw">
+            <h1>FAQ</h1>
+            <h2>Shipping</h2>
+            <h3><button type="button" class="faq-q" aria-expanded="false" aria-controls="a1">How long does delivery
+                    take?</button></h3>
+            <div class="faq-a" id="a1" hidden>
+                <p>Sample policy: 3 to 5 working days within Pakistan.</p>
+            </div>
+            <h3><button type="button" class="faq-q" aria-expanded="false" aria-controls="a2">Do you ship
+                    internationally?</button></h3>
+            <div class="faq-a" id="a2" hidden>
+                <p>Not at present. Sample policy: delivery is within Pakistan only.</p>
+            </div>
+            <h2>Returns</h2>
+            <h3><button type="button" class="faq-q" aria-expanded="false" aria-controls="a3">Can I return an
+                    item?</button></h3>
+            <div class="faq-a" id="a3" hidden>
+                <p>Sample policy: within 14 days, unworn and with tags attached.</p>
+            </div>
+            <h3><button type="button" class="faq-q" aria-expanded="false" aria-controls="a4">Can I exchange a
+                    size?</button></h3>
+            <div class="faq-a" id="a4" hidden>
+                <p>Sample policy: yes, within 14 days, if the size is in stock.</p>
+            </div>
+            <h2>Payment</h2>
+            <h3><button type="button" class="faq-q" aria-expanded="false" aria-controls="a5">Which payment methods do
+                    you accept?</button></h3>
+            <div class="faq-a" id="a5" hidden>
+                <p>This is a demo website, so no payment is taken.</p>
+            </div>
+            <h3><button type="button" class="faq-q" aria-expanded="false" aria-controls="a6">Do I need to enter card
+                    details?</button></h3>
+            <div class="faq-a" id="a6" hidden>
+                <p>No. The demo checkout only asks for delivery details.</p>
+            </div>
+
+        </main>
+        <footer class="site-footer">
+
+            <div class="container footer-content">
+
+                <div class="footer-brand">
+                    <h2>Silver Lining Wardrobe</h2>
+                    <p>Timeless Treasures.</p>
+                    <p>
+                        Discover elegance, style and timeless
+                        fashion in every detail.
+                    </p>
+                </div>
+
+                <div class="footer-column">
+                    <h3>Explore</h3>
+                    <a href="index.html">Home</a>
+                    <a href="about.html">About Us</a>
+                    <a href="shop.html">Shop All</a>
+                    <a href="new-arrivals.html">New Arrivals</a>
+                </div>
+
+                <div class="footer-column">
+                    <h3>Collections</h3>
+                    <a href="women.html">Women's Collection</a>
+                    <a href="men.html">Men's Collection</a>
+                    <a href="footwear.html">Footwear</a>
+                    <a href="jewellery.html">Jewellery</a>
+                </div>
+
+                <div class="footer-column">
+                    <h3>Customer Care</h3>
+                    <a href="contact.html">Contact Us</a>
+                            <a href="login.html">Login / Sign-up</a>
+
+                    <a href="faq.html">FAQs</a>
+                    <a href="size-guide.html">Size Guide</a>
+                    <a href="cart.html">Shopping Cart</a>
+                </div>
+
+            </div>
+
+            <div class="footer-bottom">
+                <p>
+                    © 2026 Silver Lining Wardrobe.
+                    All Rights Reserved.
+                </p>
+            </div>
+
+        </footer>
+        <script src="js/products.js"></script>
+        <script src="js/storage.js"></script>
+        <script src="js/account-support.js"></script>
+        <script src="js/main.js"></script>
+    </body>
+
 </html>

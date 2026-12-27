@@ -1,0 +1,470 @@
+/* =========================================================
+   ACCOUNT SUPPORT PAGES
+   Checkout | Login | Contact | FAQ
+   Silver Lining Wardrobe
+   ========================================================= */
+
+/* Main page container */
+.lsw {
+    max-width: 1000px;
+    margin: 35px auto;
+    padding: 35px 25px;
+    font-family: 'DM Sans', sans-serif;
+    color: var(--navy);
+}
+
+.lsw * {
+    box-sizing: border-box;
+}
+
+.lsw [hidden] {
+    display: none !important;
+}
+
+/* Main headings */
+.lsw h1 {
+    font-family: 'Playfair Display', serif;
+    font-size: 38px;
+    text-align: center;
+    color: var(--navy);
+    margin-bottom: 30px;
+}
+
+.lsw h2 {
+    font-family: 'Playfair Display', serif;
+    font-size: 25px;
+    color: var(--navy);
+    margin: 20px 0 15px;
+}
+
+.lsw h3 {
+    color: var(--navy);
+}
+
+/* Contact page columns */
+.cols {
+    display: grid;
+    grid-template-columns: 1.2fr 0.8fr;
+    gap: 30px;
+    align-items: start;
+}
+
+/* Cards and forms */
+.lsw form,
+.lsw .card {
+    background: #ffffff;
+    border: 1px solid var(--line);
+    border-radius: 8px;
+    padding: 25px;
+    box-shadow: 0 8px 25px rgba(13, 29, 51, 0.06);
+}
+
+.lsw .card {
+    line-height: 1.9;
+}
+
+.lsw address {
+    font-style: normal;
+    margin-bottom: 18px;
+}
+
+/* Form fields */
+.field {
+    margin-bottom: 18px;
+}
+
+.field label {
+    display: block;
+    font-weight: 600;
+    margin-bottom: 7px;
+    color: var(--navy);
+}
+
+.field input,
+.field textarea {
+    width: 100%;
+    padding: 12px 14px;
+    font: inherit;
+    color: var(--navy);
+    background: #ffffff;
+    border: 1px solid #cbd1da;
+    border-radius: 5px;
+    outline: none;
+    transition: border-color 0.2s, box-shadow 0.2s;
+}
+
+.field input:focus,
+.field textarea:focus {
+    border-color: var(--navy);
+    box-shadow: 0 0 0 3px rgba(20, 41, 73, 0.10);
+}
+
+.field textarea {
+    resize: vertical;
+    min-height: 120px;
+}
+
+.field [aria-invalid="true"] {
+    border: 2px solid #b00020;
+}
+
+.err {
+    display: block;
+    color: #b00020;
+    font-size: 13px;
+    margin-top: 5px;
+}
+
+/* Buttons */
+.lsw .btn {
+    display: inline-block;
+    background: var(--navy);
+    color: #ffffff;
+    border: 1px solid var(--navy);
+    border-radius: 5px;
+    padding: 12px 25px;
+    font: inherit;
+    font-weight: 600;
+    cursor: pointer;
+    text-decoration: none;
+    transition: 0.25s;
+}
+
+.lsw .btn:hover {
+    background: var(--navy-deep);
+    border-color: var(--navy-deep);
+}
+
+/* Success and messages */
+.success {
+    color: #146c2e;
+    font-weight: 600;
+}
+
+.msg {
+    margin-top: 15px;
+}
+
+.total {
+    font-weight: 700;
+    font-size: 1.25rem;
+    color: var(--navy);
+}
+
+/* Password rules */
+#rules {
+    padding-left: 20px;
+}
+
+#rules li::before {
+    content: "✗ ";
+}
+
+#rules li.ok {
+    color: #146c2e;
+}
+
+#rules li.ok::before {
+    content: "✓ ";
+}
+
+/* FAQ page */
+.faq-q {
+    width: 100%;
+    display: block;
+    text-align: left;
+    background: #ffffff;
+    color: var(--navy);
+    border: 1px solid var(--line);
+    border-radius: 6px;
+    padding: 17px 20px;
+    margin: 10px 0;
+    font-family: 'DM Sans', sans-serif;
+    font-size: 15px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+.faq-q:hover {
+    background: #edf0f4;
+    border-color: var(--silver);
+}
+
+.faq-q::after {
+    content: "+";
+    float: right;
+    font-size: 20px;
+}
+
+.faq-q[aria-expanded="true"] {
+    background: var(--navy);
+    color: #ffffff;
+    border-color: var(--navy);
+}
+
+.faq-q[aria-expanded="true"]::after {
+    content: "−";
+}
+
+.faq-a {
+    background: #ffffff;
+    border-left: 3px solid var(--silver);
+    padding: 12px 20px;
+    margin: -2px 0 15px;
+    color: #586477;
+    line-height: 1.8;
+}
+
+/* Keyboard accessibility */
+.lsw :focus-visible {
+    outline: 3px solid #8298b5;
+    outline-offset: 3px;
+}
+
+/* Responsive layout */
+@media (max-width: 700px) {
+    .lsw {
+        padding: 25px 16px;
+        margin: 15px auto;
+    }
+
+    .lsw h1 {
+        font-size: 30px;
+    }
+
+    .cols {
+        grid-template-columns: 1fr;
+        gap: 20px;
+    }
+
+    .lsw form,
+    .lsw .card {
+        padding: 20px;
+    }
+}
+/* =========================================
+   CONTACT PAGE DESIGN
+   ========================================= */
+
+body:has(#contact-form) main.lsw {
+    max-width: 1100px;
+    padding: 55px 25px 75px;
+}
+
+body:has(#contact-form) main.lsw h1 {
+    background: #142949;
+    color: white;
+    font-family: 'Playfair Display', serif;
+    font-size: 42px;
+    padding: 38px 20px;
+    margin-bottom: 45px;
+    border-radius: 8px;
+}
+
+body:has(#contact-form) .cols {
+    grid-template-columns: 1.2fr 0.8fr;
+    gap: 35px;
+}
+
+body:has(#contact-form) form {
+    background: white;
+    padding: 35px;
+    border: 1px solid #dfe3e8;
+    border-radius: 8px;
+    box-shadow: 0 12px 35px rgba(13,29,51,.09);
+}
+
+body:has(#contact-form) form h2 {
+    font-size: 28px;
+    margin: 0 0 25px;
+}
+
+body:has(#contact-form) .card {
+    background: #142949;
+    color: white;
+    padding: 35px;
+    border: none;
+    border-radius: 8px;
+    box-shadow: 0 12px 35px rgba(13,29,51,.12);
+}
+
+body:has(#contact-form) .card h2 {
+    color: white;
+    font-size: 27px;
+    margin-top: 0;
+}
+
+body:has(#contact-form) .card p,
+body:has(#contact-form) address {
+    color: #e1e5ea;
+    line-height: 2;
+}
+
+body:has(#contact-form) .field {
+    margin-bottom: 22px;
+}
+
+body:has(#contact-form) .field input,
+body:has(#contact-form) .field textarea {
+    background: #f7f7f4;
+    padding: 14px;
+}
+
+@media(max-width:700px) {
+    body:has(#contact-form) .cols {
+        grid-template-columns: 1fr;
+    }
+
+    body:has(#contact-form) main.lsw h1 {
+        font-size: 32px;
+    }
+}
+/* =========================================
+   FAQ PAGE DESIGN
+   ========================================= */
+
+body:has(.faq-q) main.lsw {
+    max-width: 950px;
+    padding: 55px 25px 75px;
+}
+
+body:has(.faq-q) main.lsw > h1 {
+    background: #142949;
+    color: #ffffff;
+    font-family: 'Playfair Display', serif;
+    font-size: 42px;
+    padding: 38px 20px;
+    border-radius: 8px;
+    margin-bottom: 45px;
+}
+
+body:has(.faq-q) main.lsw > h2 {
+    font-family: 'Playfair Display', serif;
+    font-size: 27px;
+    color: #142949;
+    margin-top: 38px;
+    margin-bottom: 18px;
+    padding-bottom: 10px;
+    border-bottom: 2px solid #c0c7d1;
+}
+
+body:has(.faq-q) .faq-q {
+    background: #ffffff;
+    color: #142949;
+    border: 1px solid #dfe3e8;
+    border-radius: 7px;
+    padding: 19px 22px;
+    margin: 12px 0;
+    font-size: 16px;
+    box-shadow: 0 4px 15px rgba(13,29,51,.04);
+}
+
+body:has(.faq-q) .faq-q:hover {
+    background: #edf0f4;
+    border-color: #c0c7d1;
+}
+
+body:has(.faq-q) .faq-q[aria-expanded="true"] {
+    background: #142949;
+    color: #ffffff;
+    border-color: #142949;
+}
+
+body:has(.faq-q) .faq-a {
+    background: #f7f7f4;
+    border-left: 4px solid #c0c7d1;
+    border-radius: 0 0 6px 6px;
+    padding: 17px 22px;
+    margin: 0 0 16px;
+    color: #586477;
+    line-height: 1.8;
+}
+
+@media(max-width:700px) {
+    body:has(.faq-q) main.lsw > h1 {
+        font-size: 32px;
+        padding: 28px 15px;
+    }
+
+    body:has(.faq-q) main.lsw > h2 {
+        font-size: 23px;
+    }
+
+    body:has(.faq-q) .faq-q {
+        font-size: 14px;
+        padding: 16px;
+    }
+}
+/* =========================================
+   LOGIN AND SIGN-UP PAGE DESIGN
+   ========================================= */
+
+body:has(#signup-form) main.lsw {
+    max-width: 1100px;
+    padding: 55px 25px 75px;
+}
+
+body:has(#signup-form) main.lsw > h1 {
+    background: #142949;
+    color: white;
+    font-family: 'Playfair Display', serif;
+    font-size: 42px;
+    padding: 38px 20px;
+    border-radius: 8px;
+    margin-bottom: 25px;
+}
+
+body:has(#signup-form) main.lsw > p {
+    text-align: center;
+    color: #687586;
+    margin-bottom: 35px;
+}
+
+body:has(#signup-form) .cols {
+    grid-template-columns: 1fr 1fr;
+    gap: 30px;
+}
+
+body:has(#signup-form) form {
+    background: white;
+    padding: 32px;
+    border: 1px solid #dfe3e8;
+    border-radius: 8px;
+    box-shadow: 0 12px 35px rgba(13,29,51,.08);
+}
+
+body:has(#signup-form) form h2 {
+    font-family: 'Playfair Display', serif;
+    font-size: 28px;
+    margin: 0 0 25px;
+    padding-bottom: 12px;
+    border-bottom: 2px solid #c0c7d1;
+}
+
+body:has(#signup-form) .field {
+    margin-bottom: 20px;
+}
+
+body:has(#signup-form) .field input {
+    background: #f7f7f4;
+    padding: 13px;
+}
+
+body:has(#signup-form) #rules {
+    background: #f7f7f4;
+    padding: 15px 20px 15px 35px;
+    border-radius: 6px;
+    margin: 15px 0 22px;
+    line-height: 1.9;
+}
+
+@media(max-width:700px) {
+    body:has(#signup-form) .cols {
+        grid-template-columns: 1fr;
+    }
+
+    body:has(#signup-form) main.lsw > h1 {
+        font-size: 32px;
+    }
+}
